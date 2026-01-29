@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SurakshaSathi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <header>
+      <h1>SurakshaSathi</h1>
+      <p>Silent Safety Companion for Women</p>
+      <button class="toggle" onclick="toggleTheme()">🌙</button>
+    </header>
+
+    <!-- Silent Distress -->
+    <section class="card">
+      <h2>Silent Distress Check</h2>
+      <p class="desc">
+        Type a normal message. The system discreetly checks for risk.
+      </p>
+
+      <textarea id="message" placeholder="Example: I might get late today..."></textarea>
+      <button class="primary" onclick="analyzeMessage()">Analyze</button>
+
+      <p id="result" class="result"></p>
+    </section>
+
+    <!-- Emergency Actions -->
+    <section class="card">
+      <h2>Emergency Actions</h2>
+      <button class="danger" onclick="sendSOS()">Send Silent SOS</button>
+      <button class="secondary" onclick="getLocation()">Share Location</button>
+      <p id="location" class="location"></p>
+    </section>
+
+    <!-- Emergency Contacts -->
+    <section class="card">
+      <h2>Emergency Contacts</h2>
+      <ul class="contacts">
+        <li><a href="tel:112">🚓 Call Police (112)</a></li>
+        <li><a href="tel:181">🚺 Call Women Helpline (181)</a></li>
+        <li><a href="tel:108">🚑 Call Ambulance (108)</a></li>
+      </ul>
+    </section>
+
+    <!-- Privacy -->
+    <section class="card">
+      <h2>Privacy Mode</h2>
+      <p class="desc">
+        Instantly switch to a safe-looking screen to avoid suspicion.
+      </p>
+      <button class="secondary" onclick="openFake()">Switch Screen</button>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
